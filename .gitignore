@@ -16,3 +16,19 @@
 local.properties
 .env
 debug.keystore
+debug.keystore.base64
+
+# Build outputs
+/.build-outputs/
+/build
+/app/build/
+
+# Node / Web dependencies & outputs
+node_modules/
+dist/
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+npm-debug.log*
+.eslintcache
