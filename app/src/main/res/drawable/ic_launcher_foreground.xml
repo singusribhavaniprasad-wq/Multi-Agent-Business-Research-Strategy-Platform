@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Core abstract interlocking startup node (BizOS) -->
+    <path
+        android:pathData="M54,18 L88,38 L88,78 L54,98 L20,78 L20,38 Z"
+        android:strokeColor="#6F50FF"
+        android:strokeWidth="4"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M54,32 L74,44 L74,68 L54,80 L34,68 L34,44 Z"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="3"
+        android:fillColor="#1A00E5FF" />
+    <path
+        android:pathData="M54,46 L62,51 L62,60 L54,65 L46,60 L46,51 Z"
+        android:strokeColor="#00D180"
+        android:strokeWidth="2"
+        android:fillColor="#00D180" />
+</vector>
